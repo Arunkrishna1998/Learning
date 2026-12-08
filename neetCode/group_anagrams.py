@@ -11,9 +11,7 @@ def group_anagrams(strs):
         count = [0] * 26
         for j in i:
             count[ord(j) - ord("a")] += 1 
-        print(count, "=", i)
         grpMap[tuple(count)].append(i)
-    print(f"grpMap={grpMap}")
     return list(grpMap.values())
 
 print("== ",group_anagrams(strs))
